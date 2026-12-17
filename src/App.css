@@ -1,0 +1,61 @@
+/* ---------- Theme colours: change them here ---------- */
+:root {
+  --purple: #5b3cc4;
+  --ink: #241a4a;
+  --blue: #dde8ff;
+  --bg: #f4f6ff;
+  --white: #ffffff;
+  --red: #b4235a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+
+/* ---------- Header and tabs ---------- */
+header { background: var(--purple); color: var(--white); padding: 20px 5% 0; }
+h1 { font-size: 1.6rem; margin-bottom: 14px; }
+h2 { font-size: 1.05rem; margin-bottom: 12px; }
+nav { display: flex; gap: 4px; }
+.tab { background: transparent; color: var(--white); border: 0; border-radius: 10px 10px 0 0; }
+.tab.active { background: var(--bg); color: var(--purple); font-weight: 600; }
+main { padding: 24px 5%; }
+
+/* ---------- Buttons and inputs ---------- */
+button, input, select { font: inherit; padding: 8px 14px; border-radius: 8px; }
+input, select { border: 1px solid #c5cdee; background: var(--white); color: var(--ink); }
+button { cursor: pointer; border: 1px solid #c5cdee; background: var(--white); color: var(--ink); }
+button.primary { background: var(--purple); border-color: var(--purple); color: var(--white); }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #8fb0ff; }
+
+/* ---------- Summary numbers ---------- */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); background: var(--blue); border-radius: 14px; margin-bottom: 20px; }
+.stat { padding: 16px 20px; }
+.stat strong { display: block; font-size: 2rem; color: var(--purple); }
+
+/* ---------- Panels and charts ---------- */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.panel { background: var(--white); border-radius: 14px; padding: 20px; margin-bottom: 20px; min-width: 0; }
+.chart { position: relative; height: 260px; }
+.chart.tall { height: 400px; }
+.support-list { list-style: none; }
+.support-list li { padding: 8px 0; border-bottom: 1px solid var(--blue); }
+
+/* ---------- Table ---------- */
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.toolbar input { flex: 1; min-width: 200px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; white-space: nowrap; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--blue); }
+tbody tr:hover { background: var(--bg); }
+.badge { padding: 3px 10px; border-radius: 20px; background: var(--blue); font-size: .85rem; }
+.badge.support { background: #fde3ec; color: var(--red); }
+meter { width: 70px; }
+td button { padding: 4px 10px; margin-right: 4px; }
+
+/* ---------- Popup form ---------- */
+.overlay { position: fixed; inset: 0; background: rgba(36, 26, 74, .55); display: grid; place-items: center; padding: 16px; overflow-y: auto; }
+.dialog { background: var(--white); border-radius: 16px; padding: 24px; width: min(420px, 100%); }
+label { display: block; margin-bottom: 8px; font-size: .9rem; }
+label input { display: block; width: 100%; }
+.error { color: var(--red); }
+.actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 10px; }
